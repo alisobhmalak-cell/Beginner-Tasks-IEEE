@@ -1,0 +1,52 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+   
+   
+}
+
+
+.Sedans{
+    background-color: rgb(255, 136, 0);
+    h2{
+        color: rgb(255, 255, 255);
+        font-family: Bebas Neue;
+    }
+    p{
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+    }
+   
+    padding: 50px;
+
+}
+.Suvs{
+    background-color: rgb(33, 115, 114);
+    h2{
+        color: rgb(255, 255, 255);
+        font-family: Bebas Neue; 
+    }
+    p{
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+    }
+    padding: 50px;
+
+} 
+
+.Luxury{
+    background-color: rgb(2, 49, 40);
+    h2{
+        color: rgb(255, 255, 255);
+        font-family: Bebas Neue;
+    }
+    p{
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+    }
+    padding: 50px;
+
+}
